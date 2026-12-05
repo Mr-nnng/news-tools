@@ -1,0 +1,262 @@
+{
+  "weekLabel": "2026年第49周",
+  "weekInfo": "2026 年第 49 周 / 2026-12-05",
+  "date": "2026-12-05",
+  "count": 14,
+  "totalCount": 14,
+  "coverSummary": "本周 GitHub Trending 收录 14 个热门仓库，涵盖形式化验证 · AI 智能体技能 · AI 视频剪辑 · 知识库与白板等领域。orca 本周新增 14211 Star 领跑增量榜，superpowers 以 332910 Star 位居总量榜首，智能体工具链与协作生态持续升温。",
+  "repos": [
+    {
+      "rank": 1,
+      "name": "formal-math",
+      "author": "anthropics",
+      "url": "https://github.com/anthropics/formal-math",
+      "stars": 1945,
+      "forks": 253,
+      "weeklyStars": 761,
+      "language": "Lean",
+      "langColor": "#3D6AC9",
+      "zhDesc": "Anthropic 开源的 Lean 4 机器验证形式化项目集，涵盖黎曼 zeta 函数零点、3SUM/APSP 下界、ETH 与 VP≠VNP 等重大结论。每个子目录为独立 Lake 工程，经独立内核与 Palomar 校验，确保证明无 sorry。",
+      "features": [
+        "多项重大数学与复杂性理论定理形式化",
+        "每个子目录独立 Lake 工程可单独构建",
+        "独立 nanoda 内核与沙箱校验无 sorry"
+      ],
+      "audience": "形式化数学研究者、Lean 4 开发者、理论计算机科学研究者、密码学与复杂性理论学者、学术论文作者"
+    },
+    {
+      "rank": 2,
+      "name": "heretic",
+      "author": "p-e-w",
+      "url": "https://github.com/p-e-w/heretic",
+      "stars": 45541,
+      "forks": 8625,
+      "weeklyStars": 2050,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "无需训练的本地语言模型改造工具，通过数学方法定向抑制模型拒答、废话、谄媚等行为，无需昂贵训练，在个人显卡上几十分钟即可完成。让普通用户也能像大厂一样修改而非仅运行 LLM。",
+      "features": [
+        "零训练修改模型行为仅需消费级显卡",
+        "预置配置去除审查降废话减谄媚",
+        "插件化评分器与可复现模型清单"
+      ],
+      "audience": "开源模型研究者、本地大模型玩家、AI 安全研究者、模型微调工程师、LLM 应用开发者"
+    },
+    {
+      "rank": 3,
+      "name": "Claude-BugHunter",
+      "author": "elementalsouls",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 35377,
+      "forks": 3497,
+      "weeklyStars": 9864,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "面向漏洞赏金与外部红队工作的 Claude Code 技能包，内置 85 个技能、16 个斜杠命令和 681 条公开报告模式。按主题自动加载攻防知识与验证流程，让 Claude 从聊天机器人变成懂利用链的安全研究员。",
+      "features": [
+        "85 个技能覆盖 24 类漏洞与利用链模板",
+        "按主题自动加载，无需手动调用技能名",
+        "企业身份与基础设施攻击矩阵及报告校验"
+      ],
+      "audience": "漏洞赏金猎人、渗透测试工程师、红队成员、安全研究员、应用安全工程师"
+    },
+    {
+      "rank": 4,
+      "name": "autoclip",
+      "author": "zhouxiaoka",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": 22145,
+      "forks": 3076,
+      "weeklyStars": 4676,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "开源的本地优先 AI 视频剪辑工具，一键把播客、访谈、直播回放等长视频自动剪成短视频，并生成字幕、封面与发布文案。内置 MCP 与 CLI，可让 AI 智能体直接调用，零订阅零付费。",
+      "features": [
+        "自动识别高光段落，长视频一键切片成片",
+        "36 套病毒式模板与 AI 风格克隆可自定义品牌",
+        "内置 MCP 与 CLI，AI 智能体可直接调用剪辑"
+      ],
+      "audience": "短视频创作者、播客与自媒体运营、AI 应用开发者、剪辑师、增长营销人员"
+    },
+    {
+      "rank": 5,
+      "name": "last30days-skill",
+      "author": "mvanhorn",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 80755,
+      "forks": 7499,
+      "weeklyStars": 4550,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "AI Agent 社交搜索技能，可并行检索 Reddit、X、YouTube、TikTok、Polymarket 等 30+ 平台近 30 天内容。按真实点赞、播放与下注数据排序，由 Agent 合成一份可直接引用的研究简报。",
+      "features": [
+        "跨 30+ 平台并行检索近 30 天内容",
+        "按真实互动与市场赔率排序而非 SEO",
+        "自动合并同一事件并输出带引用简报"
+      ],
+      "audience": "投资人、产品经理、内容创作者、开发者、市场研究人员"
+    },
+    {
+      "rank": 6,
+      "name": "awesome-design-md",
+      "author": "VoltAgent",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 133641,
+      "forks": 14660,
+      "weeklyStars": 3289,
+      "language": "",
+      "langColor": "",
+      "zhDesc": "由 VoltAgent 整理的 134 份 DESIGN.md 设计系统文档合集，覆盖 Anthropic、Stripe、Apple 等知名品牌站点。放入项目根目录即可让 AI 编码代理生成风格一致的高质量界面。",
+      "features": [
+        "134 份真实站点设计系统文档开箱即用",
+        "涵盖配色、字体、组件与布局的完整规范",
+        "附可视化预览页与现成 Agent 提示词"
+      ],
+      "audience": "前端开发工程师、UI 设计师、AI 编程工具用户、独立开发者、产品经理"
+    },
+    {
+      "rank": 7,
+      "name": "diagram-design",
+      "author": "cathrynlavery",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 79245,
+      "forks": 5550,
+      "weeklyStars": 4880,
+      "language": "HTML",
+      "langColor": "#E34C26",
+      "zhDesc": "面向 AI 编程代理的图表设计技能，用自然语言描述即可生成自包含 HTML + SVG 文件，内置 54 种图表类型。以单一强调色、1px 细线、4px 网格的编辑级设计规范，摆脱 Mermaid 生成图的千篇一律，还能抓取官网配色与字体自动套用品牌。",
+      "features": [
+        "54 种图表类型覆盖架构、流程、时序与数据图",
+        "输出单文件 HTML+SVG，双击即开无构建依赖",
+        "抓取官网配色字体，一键套用品牌风格"
+      ],
+      "audience": "技术写作者、软件架构师、产品经理、独立开发者、AI 编程工具重度用户"
+    },
+    {
+      "rank": 8,
+      "name": "CLI-Anything",
+      "author": "HKUDS",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 71049,
+      "forks": 6693,
+      "weeklyStars": 4236,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "香港大学开源的 CLI 生成框架，可将任意带源码的软件自动转化为 Agent 原生的命令行工具。通过 7 阶段流水线生成带 JSON 输出、REPL 与完整测试的 CLI，让 AI 智能体直接操控专业软件。",
+      "features": [
+        "一条命令将任意源码软件生成完整 CLI",
+        "内置 JSON 输出、REPL 与撤销重做会话",
+        "CLI-Hub 支持一键搜索安装与更新"
+      ],
+      "audience": "AI 智能体开发者、自动化工程师、软件工具链开发者、科研人员、DevOps 工程师"
+    },
+    {
+      "rank": 9,
+      "name": "superpowers",
+      "author": "obra",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 332910,
+      "forks": 29833,
+      "weeklyStars": 6175,
+      "language": "Shell",
+      "langColor": "#89E051",
+      "zhDesc": "为 AI 编程智能体打造的可组合技能框架与软件开发方法论。通过自动触发的技能，让智能体先理清需求、写计划、走 TDD 和代码评审，而不是直接埋头写代码。",
+      "features": [
+        "技能自动触发，无需手动调用或改配置",
+        "覆盖头脑风暴、计划、TDD、评审全流程",
+        "兼容 Claude Code、Cursor、Codex 等十余种工具"
+      ],
+      "audience": "AI 编程工具用户、软件工程师、技术团队负责人、开源贡献者"
+    },
+    {
+      "rank": 10,
+      "name": "stitch-skills",
+      "author": "google-labs-code",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "stars": 16523,
+      "forks": 1906,
+      "weeklyStars": 2963,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "面向 Google Stitch 的 Agent Skills 技能库，兼容 Claude Code、Cursor、Codex 等编码智能体。内置 16 个技能，覆盖代码转设计、界面生成、React/React Native 组件导出与设计规范提取，打通设计与开发闭环。",
+      "features": [
+        "16 个技能打包为设计、构建、工具三类插件",
+        "代码与设计双向转换并自动提取 DESIGN.md",
+        "支持 npx 一键安装与原生插件市场接入"
+      ],
+      "audience": "前端工程师、UI/UX 设计师、AI 应用开发者、全栈开发者、技术负责人"
+    },
+    {
+      "rank": 11,
+      "name": "orca",
+      "author": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 156768,
+      "forks": 10070,
+      "weeklyStars": 14211,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "Orca 是一个开源的智能体 IDE 与机器人编排平台，可托管你自带的 Claude Code、Codex 等任意 CLI 智能体。它支持桌面、移动和远程运行时，让你能在 Slack 或手机上派活并随时接管审阅。",
+      "features": [
+        "在 Slack/Linear/GitHub 派单自动产出 PR",
+        "协调智能体拆分任务并行隔离工作区",
+        "桌面手机远程随处接管，聊天终端互通"
+      ],
+      "audience": "软件工程师、AI 应用开发者、技术团队负责人、DevOps 工程师、开源贡献者"
+    },
+    {
+      "rank": 12,
+      "name": "AFFiNE",
+      "author": "toeverything",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "stars": 82420,
+      "forks": 6226,
+      "weeklyStars": 3257,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "AFFiNE 是开源的一站式知识库，把文档、白板与数据库表格融合在同一块无边画布上，被视为 Notion 与 Miro 的替代方案。本地优先、隐私可控、支持自托管与实时协作，并内置多模态 AI 助手。",
+      "features": [
+        "文档与白板无缝融合，任意块可拖上画布",
+        "本地优先存储，支持实时协作与自托管",
+        "内置 AI 助手，可生成幻灯片、思维导图与原型"
+      ],
+      "audience": "知识管理爱好者、团队协作负责人、开源自托管用户、产品与设计人员、内容创作者"
+    },
+    {
+      "rank": 13,
+      "name": "qm",
+      "author": "yc-software",
+      "url": "https://github.com/yc-software/qm",
+      "stars": 16290,
+      "forks": 2021,
+      "weeklyStars": 440,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "为团队打造的多人在线 Agent 运行框架，可在 Slack 和网页中使用，并部署在你自己的云上、接入自己的模型与密钥。每人每个频道都拥有隔离的记忆、文件、权限与常驻沙箱，让 Agent 从个人助手升级为团队协作成员。",
+      "features": [
+        "个人与共享作用域隔离记忆、文件与权限",
+        "Slack 与网页共用同一身份和配置",
+        "常驻后台任务支持定时、监听与 Webhook"
+      ],
+      "audience": "平台工程师、AI 应用开发者、企业 IT 管理员、团队技术负责人、基础设施运维"
+    },
+    {
+      "rank": 14,
+      "name": "plugins",
+      "author": "cursor",
+      "url": "https://github.com/cursor/plugins",
+      "stars": 21701,
+      "forks": 2640,
+      "weeklyStars": 1667,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "Cursor 官方插件仓库，为主流开发工具和 SaaS 产品提供标准化的 agent 插件规范与实现。每个插件独立成目录，自带 manifest、技能、规则与 MCP 配置，可即插即用扩展 AI 编码能力。",
+      "features": [
+        "统一插件规范，manifest 与目录结构清晰",
+        "技能、规则与 MCP 服务开箱即用",
+        "覆盖 GitHub、Google、Salesforce 等生态"
+      ],
+      "audience": "Cursor 用户、插件开发者、AI 编程工具开发者、DevOps 工程师、全栈开发者"
+    }
+  ]
+}

@@ -1,7 +1,17 @@
 {
   "gh": {
-    "count": 26,
+    "count": 27,
     "months": [
+      {
+        "label": "2026年12月",
+        "items": [
+          {
+            "date": "2026-12-05",
+            "count": 14,
+            "summary": "本周 GitHub Trending 收录 14 个热门仓库，涵盖形式化验证 · AI 智能体技能 · AI 视频剪辑 · 知识库与白板等领域。orca 本周新增 14211 Star 领跑增量榜，superpowers 以 332910 Star 位居总量榜首，智能体工具链与协作生态持续升温。"
+          }
+        ]
+      },
       {
         "label": "2026年11月",
         "items": [

@@ -11,6 +11,7 @@ wallstreet_update.py — 华尔街见闻三栏目（早餐/早间汇总/盘前�
     21:48~22:01）。若抓取时条目还没发出来，脚本会用单请求探测最新一页并
     轮询等待，直到条目出现或超出等待预算，然后再做一次完整的窗口抓取。
 
+    完整窗口抓取异常时，如果轮询已探测到当日栏目条目，会回退使用探测结果。
     轮询只在「目标日期 == 今天」时启用（补历史数据没有等待意义）。
 
 用法:
@@ -135,16 +136,24 @@ def update_section(
     elif wait_minutes > 0:
         print(f"  ⏭️  目标日期非今天（{date_str}），跳过等待发布")
 
-    result = fetch_live_between(
-        start_dt=start,
-        end_dt=end,
-        score=SECTION_SCORE,
-        verbose=verbose,
-    )
-    print(f"  ℹ️  窗口内命中 {result.total_count} 条快讯")
+    try:
+        result = fetch_live_between(
+            start_dt=start,
+            end_dt=end,
+            score=SECTION_SCORE,
+            verbose=verbose,
+        )
+        print(f"  ℹ️  窗口内命中 {result.total_count} 条快讯")
 
-    hits = find_section_items(result.items, section)
-    print(f"  ℹ️  栏目 [{label}] 匹配 {len(hits)} 条")
+        hits = find_section_items(result.items, section)
+        print(f"  ℹ️  栏目 [{label}] 匹配 {len(hits)} 条")
+    except Exception as e:
+        print(f"  ⚠️  窗口抓取失败: {e}")
+        if probed is not None:
+            print("  ⚠️  使用轮询探测到的栏目条目作为回退")
+            hits = [probed]
+        else:
+            raise
 
     latest = hits[0] if hits else probed
     if latest is None:

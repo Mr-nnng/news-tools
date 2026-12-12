@@ -1,10 +1,15 @@
 {
   "gh": {
-    "count": 27,
+    "count": 28,
     "months": [
       {
         "label": "2026年12月",
         "items": [
+          {
+            "date": "2026-12-12",
+            "count": 17,
+            "summary": "本周 GitHub Trending 收录 17 个热门仓库，涵盖本地大模型推理 · AI 智能体 · 开源安全 · 生成式 UI 等领域。orca 本周新增 19578 Star 领跑，并以 176941 Star 位居总量榜首；Strata、magnitude 分别新增 9831、7587 Star，本地推理热度延续。"
+          },
           {
             "date": "2026-12-05",
             "count": 14,

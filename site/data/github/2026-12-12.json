@@ -1,0 +1,316 @@
+{
+  "weekLabel": "2026年第50周",
+  "weekInfo": "2026 年第 50 周 / 2026-12-12",
+  "date": "2026-12-12",
+  "count": 17,
+  "totalCount": 17,
+  "coverSummary": "本周 GitHub Trending 收录 17 个热门仓库，涵盖本地大模型推理 · AI 智能体 · 开源安全 · 生成式 UI 等领域。orca 本周新增 19578 Star 领跑，并以 176941 Star 位居总量榜首；Strata、magnitude 分别新增 9831、7587 Star，本地推理热度延续。",
+  "repos": [
+    {
+      "rank": 1,
+      "name": "magnitude",
+      "author": "magnitudedev",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars": 18005,
+      "forks": 1540,
+      "weeklyStars": 7587,
+      "language": "Rust",
+      "langColor": "#DEA584",
+      "zhDesc": "Magnitude 是开源推理引擎，将模型分层分布到 GPU、内存和 SSD，让大模型在普通 Mac 和 PC 上流畅运行。支持 Apple Silicon、NVIDIA、AMD、Intel 及纯 CPU，免费开源，数据与模型全程留在本机。",
+      "features": [
+        "按 GPU、内存、SSD 分层调度专家权重",
+        "针对本机芯片自动编译优化推理内核",
+        "一键接入 Pi、Codex 等主流编程智能体"
+      ],
+      "audience": "本地大模型爱好者、AI 应用开发者、独立开发者、注重隐私的企业团队、边缘与服务器运维工程师"
+    },
+    {
+      "rank": 2,
+      "name": "basalt",
+      "author": "jesdga95",
+      "url": "https://github.com/jesdga95/basalt",
+      "stars": 6290,
+      "forks": 1133,
+      "weeklyStars": 3232,
+      "language": "C++",
+      "langColor": "#F34B7D",
+      "zhDesc": "面向 NVIDIA Blackwell 架构深度优化的本地大模型推理引擎，支持 Qwen、DeepSeek、Gemma、GLM 等十余款主流模型。可将 MoE 专家权重卸载到系统内存，并以 OpenAI/Anthropic 兼容接口提供服务。",
+      "features": [
+        "Blackwell 显卡与 DGX Spark 原生优化",
+        "MoE 专家权重卸载到内存并支持多卡",
+        "内置 OpenAI 与 Anthropic 兼容服务端"
+      ],
+      "audience": "本地部署爱好者、AI 应用开发者、推理性能工程师、企业私有化部署团队、模型研究人员"
+    },
+    {
+      "rank": 3,
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 11164,
+      "forks": 2031,
+      "weeklyStars": 3748,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Decepticon 是面向红队的开源自主渗透智能体，可像真实攻击者一样完成侦察、利用、提权、横向移动到 C2 的完整攻击链。依托 Kali 沙箱隔离与多智能体编排，让自动化渗透摆脱只会跑扫描器写报告的演示阶段。",
+      "features": [
+        "16 个专职智能体按杀伤链阶段协同执行完整攻击链",
+        "持久 tmux 会话自动识别提示符，原生支持交互式工具",
+        "Kali 沙箱与双网络隔离，XBOW 基准通过率 98%"
+      ],
+      "audience": "红队渗透测试工程师、安全研究人员、漏洞挖掘人员、企业安全防御团队、AI 安全研究者"
+    },
+    {
+      "rank": 4,
+      "name": "LangBot",
+      "author": "langbot-app",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 23546,
+      "forks": 2306,
+      "weeklyStars": 3346,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "开源多平台 AI 机器人平台，可将大模型助手接入 Slack、Discord、Telegram、微信、QQ、飞书、钉钉等聊天软件。内置 Agent、工作流编排、知识库与插件市场，让 AI 直接在群聊和客服场景中处理日常事务。",
+      "features": [
+        "一键接入九大聊天平台，统一后台管理所有机器人",
+        "可视化工作流画布，定时任务与事件自动触发",
+        "对接 GPT、DeepSeek、Dify、n8n 与本地 Ollama"
+      ],
+      "audience": "社区运营者、企业 IT 与运维、客服团队、AI 应用开发者、私域运营人员"
+    },
+    {
+      "rank": 5,
+      "name": "openui",
+      "author": "thesysdev",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 22956,
+      "forks": 1760,
+      "weeklyStars": 5928,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "OpenUI 是围绕紧凑流式语言 OpenUI Lang 构建的生成式 UI 框架，让模型输出直接渲染为可交互结构化界面。它框架无关，覆盖 React、Vue、SwiftUI、Compose 及 Slack 等聊天平台，token 消耗比 JSON 少最多 67%。",
+      "features": [
+        "OpenUI Lang 流式解析渲染，比 JSON 省最多 67% token",
+        "框架无关核心，覆盖 React/Vue/SwiftUI/Compose 多端",
+        "内置图表表单组件库，可自动生成模型提示词"
+      ],
+      "audience": "AI 应用开发者、前端工程师、LLM 产品经理、聊天机器人开发者、全栈工程师"
+    },
+    {
+      "rank": 6,
+      "name": "Strata",
+      "author": "Niko1221",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars": 61108,
+      "forks": 7028,
+      "weeklyStars": 9831,
+      "language": "C++",
+      "langColor": "#F34B7D",
+      "zhDesc": "开源本地 AI 推理引擎与桌面应用，一键在 Windows、Linux、Mac 上运行大模型，完整支持 Intel、AMD、Nvidia 与 Apple 硬件。无需账号与云端，让普通消费级电脑也能流畅聊天、写代码和处理图像。",
+      "features": [
+        "一键安装桌面应用，首次启动自动下载匹配显卡引擎",
+        "覆盖 Nvidia、AMD、Intel Arc 与 Apple 全平台硬件加速",
+        "内置量化模型包，兼容 OpenAI 与 Anthropic 接口"
+      ],
+      "audience": "本地 AI 爱好者、独立开发者、隐私敏感用户、AI 应用开发者、数据科学家"
+    },
+    {
+      "rank": 7,
+      "name": "openworker",
+      "author": "andrewyng",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars": 23267,
+      "forks": 3434,
+      "weeklyStars": 2919,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "本地优先的开源 AI 桌面助手，可在自己电脑上完成调研、写作、代码审查与跨工具任务，并提供 harness SDK 用于构建自定义智能体应用。以审批门控、审计追踪与沙箱隔离保障自动化安全可控。",
+      "features": [
+        "桌面端一站式完成调研、写作与代码审查",
+        "审批门控、审计追踪与 OpenShell 沙箱保障",
+        "提供 TypeScript/Rust SDK 构建自有智能体"
+      ],
+      "audience": "AI 应用开发者、知识工作者、安全工程师、技术团队负责人、自动化爱好者"
+    },
+    {
+      "rank": 8,
+      "name": "infisical",
+      "author": "Infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "stars": 33825,
+      "forks": 2927,
+      "weeklyStars": 2684,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "Infisical 是开源安全基础设施平台，统一管理密钥、证书、KMS、特权访问和 AI Agent 凭证。内置版本管理与泄露扫描，让安全能力像开发工具一样易用，团队无需额外安全专家即可落地。",
+      "features": [
+        "集中管理密钥并按环境同步至 GitHub、Vercel、K8s",
+        "内置 140+ 类型泄露扫描与 pre-commit 拦截钩子",
+        "证书签发续期、KMS 加密签名与特权会话录制"
+      ],
+      "audience": "DevOps 工程师、后端开发者、安全工程师、SRE、平台架构师"
+    },
+    {
+      "rank": 9,
+      "name": "orca",
+      "author": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 176941,
+      "forks": 11395,
+      "weeklyStars": 19578,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "开源 Agent IDE，可用自己的 Claude Code、Codex 等命令行订阅运行一支 bot 舰队，支持桌面、移动端与远程机器。并行 worktree 编排多个 agent，把 Slack、GitHub 任务变成可审查的 PR。",
+      "features": [
+        "多 agent 并行编排，独立 worktree 互不干扰",
+        "Chat 与终端随时切换且不丢上下文",
+        "手机端与远程主机随时接管 agent 任务"
+      ],
+      "audience": "AI 编程工具用户、软件开发者、技术团队负责人、DevOps 工程师、开源贡献者"
+    },
+    {
+      "rank": 10,
+      "name": "context-mode",
+      "author": "mksglu",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 37424,
+      "forks": 2516,
+      "weeklyStars": 1630,
+      "language": "JavaScript",
+      "langColor": "#F1E05A",
+      "zhDesc": "本地运行的免费插件，让 11 种 AI 编码助手的工具输出不再挤占上下文窗口，完整结果存入本机 SQLite 索引按需检索。上下文占用量平均减少约 99%，零遥测、数据不出本机。",
+      "features": [
+        "沙箱执行代码仅回传脚本打印结果",
+        "SQLite FTS5 双索引支持 BM25 与 RRF 混合检索",
+        "兼容 Claude Code、Codex、Gemini CLI 等 11 种助手"
+      ],
+      "audience": "AI 编程工具重度用户、Claude Code 开发者、注重隐私的工程团队、DevOps 工程师、开源爱好者"
+    },
+    {
+      "rank": 11,
+      "name": "omlx",
+      "author": "jundot",
+      "url": "https://github.com/jundot/omlx",
+      "stars": 25536,
+      "forks": 2634,
+      "weeklyStars": 1236,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "专为 Apple Silicon 打造的 LLM 推理服务器，支持连续批处理与热内存/SSD 两级 KV 缓存。可通过 macOS 菜单栏一键启停监控，兼容 OpenAI 与 Anthropic API，让本地模型真正胜任编码等实际工作。",
+      "features": [
+        "热内存与 SSD 两级 KV 缓存，重启后仍复用前缀",
+        "连续批处理并发请求，多模型 LRU 调度与空闲卸载",
+        "原生菜单栏应用一键启停，内置管理面板与压测"
+      ],
+      "audience": "Apple Silicon 开发者、本地 LLM 部署者、AI 应用开发者、macOS 效率用户、机器学习工程师"
+    },
+    {
+      "rank": 12,
+      "name": "awesome-design-md",
+      "author": "VoltAgent",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 139423,
+      "forks": 15176,
+      "weeklyStars": 6685,
+      "language": "",
+      "langColor": "",
+      "zhDesc": "整理 134 个知名品牌网站的设计系统 DESIGN.md 文本文件，涵盖配色、字体、组件与布局规则。把它放入项目目录，AI 编程助手即可生成风格统一、还原度高的 UI。",
+      "features": [
+        "收录 134 个品牌网站的设计系统",
+        "涵盖配色、字体、组件与布局规范",
+        "附亮暗双色预览页与 AI 提示模板"
+      ],
+      "audience": "前端开发者、UI 设计师、AI 编程工具用户、独立开发者、产品经理"
+    },
+    {
+      "rank": 13,
+      "name": "locally-uncensored",
+      "author": "PurpleDoubleD",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars": 8071,
+      "forks": 1131,
+      "weeklyStars": 3083,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "一站式本地 AI 桌面工作室，集成无审查对话、图像与视频生成、编码智能体和工具调用代理。无需 Docker、终端或配置文件，Windows 和 Linux 装上即用，数据全程留在本机。",
+      "features": [
+        "聊天、生图、视频与编码代理同窗口切换",
+        "自动检测并托管 Ollama 等十二种本地引擎",
+        "编码代理先展示 diff 再改代码并跑测试"
+      ],
+      "audience": "本地 AI 爱好者、隐私敏感用户、独立开发者、AI 内容创作者、小型研发团队"
+    },
+    {
+      "rank": 14,
+      "name": "unsloth",
+      "author": "unslothai",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 83560,
+      "forks": 8019,
+      "weeklyStars": 2539,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Unsloth 出品的本地桌面应用，可视化运行与训练大模型和扩散模型，支持 GGUF、MLX、FP8、NVFP4 等格式与 Qwen4、DeepSeek-V4、Gemma 4、FLUX 等模型。训练速度提升 2 倍、显存占用降低 70% 且不掉精度，让本地微调与推理一站式完成。",
+      "features": [
+        "一站式本地运行与训练 LLM、扩散及语音模型",
+        "2 倍训练速度、70% 显存节省且精度无损",
+        "兼容 NVIDIA/AMD/Intel GPU 与 CPU、Vulkan"
+      ],
+      "audience": "AI 应用开发者、机器学习工程师、模型微调研究者、独立开发者、数据科学家"
+    },
+    {
+      "rank": 15,
+      "name": "bitcoin",
+      "author": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "stars": 92375,
+      "forks": 39846,
+      "weeklyStars": 1547,
+      "language": "C++",
+      "langColor": "#F34B7D",
+      "zhDesc": "比特币官方核心客户端实现，连接点对点网络下载并完整验证区块与交易，内置钱包和可选图形界面。作为比特币网络的安全基石，它是运行全节点、参与共识验证的首选软件。",
+      "features": [
+        "全节点验证区块与交易保障安全",
+        "内置钱包与可选图形界面开箱可用",
+        "支持单元测试及 Python 功能回归测试"
+      ],
+      "audience": "区块链开发者、比特币全节点运营者、密码学研究者、加密货币爱好者、安全审计工程师"
+    },
+    {
+      "rank": 16,
+      "name": "worldmonitor",
+      "author": "koala73",
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars": 93231,
+      "forks": 14668,
+      "weeklyStars": 1372,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "开源实时全球情报仪表盘，将 AI 新闻聚合、地缘冲突、航运咽喉要道、市场行情与国家风险指数整合到统一态势感知界面。支持 Web、桌面、终端多端访问，并提供 REST API、MCP 服务器与多语言 SDK，让人类与 AI 智能体都能直接消费实时情报数据。",
+      "features": [
+        "多源新闻 AI 聚合，实时监控冲突与航运要道",
+        "3D 地球与 WebGL 平面双地图引擎自由切换",
+        "内置 REST API、MCP 服务器与多语言 SDK"
+      ],
+      "audience": "地缘政治分析师、量化研究员、开源情报从业者、AI 应用开发者、财经新闻编辑"
+    },
+    {
+      "rank": 17,
+      "name": "wacrm",
+      "author": "ArnasDon",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "stars": 4450,
+      "forks": 7919,
+      "weeklyStars": 1497,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "基于官方 WhatsApp Business API 的开源自托管 CRM 模板，内置共享收件箱、联系人、销售管道、群发与无代码自动化。MIT 协议可自由 Fork 与贴牌，代码数据完全自持，无按席位收费。",
+      "features": [
+        "共享收件箱支持多客服协作与对话分配",
+        "可视化拖拽搭建无代码自动化与群发流程",
+        "自带 AI 回复助手、知识库与开放 REST API"
+      ],
+      "audience": "中小企业运营团队、销售与客服负责人、独立开发者、自托管爱好者"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "weekLabel": "2026年第51周",
+  "weekInfo": "2026 年第 51 周 / 2026-12-19",
+  "date": "2026-12-19",
+  "count": 16,
+  "totalCount": 16,
+  "coverSummary": "本周 GitHub Trending 收录 16 个热门仓库，涵盖 AI 智能体 · 本地大模型推理 · 编码助手工具链 · 金融 K 线模型 · Rust GPU UI 等领域。orca 本周新增 19242 Star 领跑，hermes-agent 以 274286 Star 位居榜首。",
+  "repos": [
+    {
+      "rank": 1,
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 20013,
+      "forks": 3362,
+      "weeklyStars": 8898,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Decepticon 是开源的自主红队 AI 智能体，能像真实攻击者一样执行侦察、利用、提权、横向移动与 C2 完整攻击链。它在 Kali 隔离沙箱中驱动交互式工具，XBOW 基准通过率达 98%，让自动化渗透从扫描器升级为真正的杀链作战。",
+      "features": [
+        "16 个专家智能体按攻击链阶段分工协作",
+        "持久 tmux 会话真实驱动交互式攻击工具",
+        "双网络隔离沙箱动态按需拉起专项负载"
+      ],
+      "audience": "红队工程师、渗透测试人员、安全研究员、AI 安全开发者、企业安全团队"
+    },
+    {
+      "rank": 2,
+      "name": "Hentai-Park",
+      "author": "twobirdsfly",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 19906,
+      "forks": 2022,
+      "weeklyStars": 12361,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "跨平台成人内容聚合客户端，汇聚本子、里番、写真、音声、小说与游戏资源，支持跨站检索、在线阅读播放与收藏追更。通过离线下载、翻译过滤与应用锁等隐私保护，让资源发现与管理一站完成。",
+      "features": [
+        "跨站检索支持标签、链接与番号直达",
+        "漫画翻页、视频续播与小说朗读多模式",
+        "离线下载、CBZ 导入导出与加密备份"
+      ],
+      "audience": "成人内容重度用户、漫画与小说阅读者、追更订阅用户、注重隐私的移动端用户、跨平台资源收藏者"
+    },
+    {
+      "rank": 3,
+      "name": "context-mode",
+      "author": "mksglu",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 42529,
+      "forks": 2800,
+      "weeklyStars": 6346,
+      "language": "JavaScript",
+      "langColor": "#F1E05A",
+      "zhDesc": "面向 11 种编码助手的本地插件，把工具输出移出上下文窗口，完整结果存入本地 SQLite FTS5 索引供按需检索。实测可减少 99% 以上的上下文字节，零遥测、可离线使用且永久免费。",
+      "features": [
+        "沙箱 Code Mode 执行，仅回传脚本输出结果",
+        "SQLite FTS5 全文与三元组索引支持按需检索",
+        "Hook 自动拦截大文件读取与网页抓取并重定向"
+      ],
+      "audience": "AI 编码助手重度用户、LLM 应用开发者、注重数据隐私的工程团队、后端与 DevOps 工程师"
+    },
+    {
+      "rank": 4,
+      "name": "plugins",
+      "author": "openai",
+      "url": "https://github.com/openai/plugins",
+      "stars": 12021,
+      "forks": 1404,
+      "weeklyStars": 3250,
+      "language": "JavaScript",
+      "langColor": "#F1E05A",
+      "zhDesc": "OpenAI 官方维护的 Codex 插件示例合集，每个插件都是可直接参考的完整工程模板。涵盖 Figma、Notion、iOS/macOS/Web 应用构建等场景，帮助开发者快速扩展 Codex 能力。",
+      "features": [
+        "提供标准 plugin.json 清单与 marketplace 配置规范",
+        "覆盖 Figma、Notion、Expo 等真实生产级插件范例",
+        "集成 skills、MCP、agents、hooks 等多类扩展面"
+      ],
+      "audience": "AI 应用开发者、Codex 插件作者、全栈工程师、工具链集成工程师、技术产品经理"
+    },
+    {
+      "rank": 5,
+      "name": "LangBot",
+      "author": "langbot-app",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 25845,
+      "forks": 2401,
+      "weeklyStars": 3197,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "开源的多平台 AI 智能体框架，把 AI 助手接入 Discord、Slack、Telegram、微信、QQ、飞书、钉钉等聊天工具。支持工作流、知识库、插件与 MCP 扩展，可对接 GPT、DeepSeek、Dify、n8n 等模型与平台，帮社群运营、团队协作与客服问答自动化。",
+      "features": [
+        "一键接入十余种主流聊天平台官方适配",
+        "可视化工作流编排与知识库问答留客",
+        "兼容 Dify/n8n/Coze 及 MCP 插件生态"
+      ],
+      "audience": "社群运营者、企业 IT 与运维工程师、客服团队、AI 应用开发者、开源爱好者"
+    },
+    {
+      "rank": 6,
+      "name": "Argus",
+      "author": "Ray-lea",
+      "url": "https://github.com/Ray-lea/Argus",
+      "stars": 26189,
+      "forks": 892,
+      "weeklyStars": 11510,
+      "language": "Rust",
+      "langColor": "#DEA584",
+      "zhDesc": "基于 Rust 与 GPUI Kit 构建的现代 Windows 任务管理器，直接调用系统原生接口，启动与页面切换速度远超系统自带版本。提供长达 30 天的资源历史回溯、CPU 温度与磁盘健康读数，以及文件占用、端口连接等深度排查能力。",
+      "features": [
+        "进程树视图与批量操作，支持句柄模块检查",
+        "30 天资源历史回溯，定位任意时刻最忙进程",
+        "文件占用、端口连接与硬件传感器排查"
+      ],
+      "audience": "Windows 高级用户、系统运维工程师、性能调优开发者、IT 支持人员、桌面应用开发者"
+    },
+    {
+      "rank": 7,
+      "name": "gpui",
+      "author": "zed-industries",
+      "url": "https://github.com/zed-industries/gpui",
+      "stars": 7773,
+      "forks": 352,
+      "weeklyStars": 2593,
+      "language": "Rust",
+      "langColor": "#DEA584",
+      "zhDesc": "Zed 团队开源的 Rust GPU 加速 UI 框架，融合即时与保留模式，原生支持 macOS、Windows、Linux 及浏览器 WebAssembly。直接调用平台图形 API 实现 120fps 渲染，已在 Zed 与 Delta 中生产验证。",
+      "features": [
+        "Flexbox 布局与类 Tailwind 的 Rust 样式方法",
+        "声明式视图配合显式状态，无需虚拟 DOM",
+        "跨平台 120fps 渲染，经 Zed 生产验证"
+      ],
+      "audience": "Rust 开发者、桌面应用开发者、编辑器与 IDE 开发者、GUI 框架研究者、WebAssembly 前端开发者"
+    },
+    {
+      "rank": 8,
+      "name": "claude-code-best-practice",
+      "author": "shanraisshan",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars": 73617,
+      "forks": 7146,
+      "weeklyStars": 3360,
+      "language": "HTML",
+      "langColor": "#E34C26",
+      "zhDesc": "面向 Claude Code 的实践知识库，系统整理子代理、命令、技能、钩子、MCP 与工作流等核心机制的最佳实践。汇总官方团队与社区的 84 条技巧和多种开发流程方法论，帮开发者从随意编码走向工程化的智能体协作。",
+      "features": [
+        "详解 Agent、Command、Skill 三元编排范式",
+        "84 条官方与社区实战技巧附原始出处",
+        "横向对比主流开发工作流与跨模型方案"
+      ],
+      "audience": "AI 编程工具重度用户、Claude Code 开发者、技术负责人、DevOps 工程师、独立开发者"
+    },
+    {
+      "rank": 9,
+      "name": "PathOfBuilding-PoE2",
+      "author": "PathOfBuildingCommunity",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "stars": 2337,
+      "forks": 650,
+      "weeklyStars": 293,
+      "language": "Lua",
+      "langColor": "#000080",
+      "zhDesc": "流放之路2的离线构筑规划器，可完整模拟伤害、防御、天赋树、技能与装备并进行精确计算。帮助玩家不进游戏就能验证 BD 强度，支持导入现有角色与分享构筑。",
+      "features": [
+        "完整攻防计算，可估算实际 DPS 与生命魔力保留",
+        "天赋树规划支持珠宝与官方链接导入实时联动",
+        "装备技能模拟支持粘贴导入、合成与分享码"
+      ],
+      "audience": "流放之路2玩家、BD 构筑爱好者、硬核理论派玩家、游戏攻略作者、内容创作者"
+    },
+    {
+      "rank": 10,
+      "name": "magnitude",
+      "author": "magnitudedev",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars": 22373,
+      "forks": 1854,
+      "weeklyStars": 4978,
+      "language": "Rust",
+      "langColor": "#DEA584",
+      "zhDesc": "开源推理引擎，把模型分层分布到 GPU、内存和 SSD，让大模型得以在普通 Mac 和 PC 上运行。它会针对你的芯片自动编译优化内核并预取专家权重，免费、私密且兼容多种 AI 编程智能体。",
+      "features": [
+        "GPU/内存/SSD 分层流式加载超大 MoE 模型",
+        "按本机芯片自动编译调优内核并预取专家",
+        "兼容任意 GGUF 模型，一键接入智能体"
+      ],
+      "audience": "本地大模型爱好者、AI 应用开发者、算法与推理工程师、注重隐私的企业用户、独立开发者"
+    },
+    {
+      "rank": 11,
+      "name": "worldmonitor",
+      "author": "koala73",
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars": 95599,
+      "forks": 14636,
+      "weeklyStars": 2963,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "开源实时全球情报仪表盘，将新闻、地缘冲突、航运要道、市场与网络威胁等多层数据聚合到一张实时地图。并提供 REST API、MCP 服务与多语言 SDK，让 AI 智能体与脚本可编程获取风险洞察。",
+      "features": [
+        "新闻、冲突、航运、市场多图层实时联动",
+        "内置 MCP 服务与 REST API 供智能体调用",
+        "支持 Ollama 本地 AI 与 Docker 一键自托管"
+      ],
+      "audience": "情报分析师、地缘政治研究人员、金融与量化从业者、AI 智能体开发者、开源情报爱好者"
+    },
+    {
+      "rank": 12,
+      "name": "hermes-agent",
+      "author": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 274286,
+      "forks": 62667,
+      "weeklyStars": 3924,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Nous Research 开源自改进 AI 智能体，内置学习闭环，能从经验中生成技能并在使用中持续优化。它拥有跨会话记忆和你的人物画像，可运行在低成本服务器上并通过 Telegram 等平台随时对话。",
+      "features": [
+        "内置学习闭环，自动生成并自我改进技能",
+        "跨会话记忆与用户画像，越用越懂你",
+        "多平台网关：Telegram、Discord、WhatsApp 等"
+      ],
+      "audience": "AI 应用开发者、智能体研究者、自动化效率极客、数据分析师、开源技术爱好者"
+    },
+    {
+      "rank": 13,
+      "name": "cinetic",
+      "author": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 4082,
+      "forks": 277,
+      "weeklyStars": 1599,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "面向编程 Agent 的动态设计技能，只需一句创意简报即可自动完成脚本撰写、画面动画、配乐剪辑与导出自检。产出不只是一支发布影片，还附带可自由修改的完整代码。",
+      "features": [
+        "一句简报生成脚本、动画、配乐与成片",
+        "内置八种合成特效与节奏剪辑评审工具",
+        "导出附带可编辑源码，改一个词即可重渲"
+      ],
+      "audience": "产品市场人员、独立开发者、前端工程师、视频创作者、AI Agent 用户"
+    },
+    {
+      "rank": 14,
+      "name": "Kronos",
+      "author": "shiyu-coder",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "stars": 50149,
+      "forks": 8239,
+      "weeklyStars": 1406,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Kronos 是首个开源的金融 K 线基础模型，基于全球 45 家以上交易所数据训练。它用分层离散分词与自回归 Transformer 统一建模 OHLCV 序列，支持零样本预测与自定义数据微调，并已获 AAAI 2026 接收。",
+      "features": [
+        "首个开源金融K线基础模型，覆盖45+交易所数据",
+        "两阶段框架将OHLCV量化为分层离散Token",
+        "提供四个尺寸预训练模型，附微调与回测流程"
+      ],
+      "audience": "量化研究员、金融数据分析师、深度学习研究者、算法交易开发者、金融科技从业者"
+    },
+    {
+      "rank": 15,
+      "name": "basalt",
+      "author": "jesdga95",
+      "url": "https://github.com/jesdga95/basalt",
+      "stars": 8325,
+      "forks": 1351,
+      "weeklyStars": 2300,
+      "language": "C++",
+      "langColor": "#F34B7D",
+      "zhDesc": "专为 NVIDIA Blackwell 架构优化的本地大模型推理引擎，支持 Qwen4、DeepSeek-V4.1 等十余款模型。MoE 专家权重可溢出到内存并支持多卡，兼容 OpenAI 与 Anthropic 接口，让消费级显卡也能私密运行大模型。",
+      "features": [
+        "MoE 专家权重卸载至内存突破显存限制",
+        "支持 NVFP4 与混合精度量化压缩体积",
+        "内置 OpenAI、Anthropic 兼容 API 服务"
+      ],
+      "audience": "本地大模型部署者、AI 应用开发者、隐私敏感企业团队、GPU 硬件爱好者、推理性能研究者"
+    },
+    {
+      "rank": 16,
+      "name": "orca",
+      "author": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 194563,
+      "forks": 12577,
+      "weeklyStars": 19242,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "Orca 是开源的智能体 IDE，可在桌面、手机和远程机器上并行调度 Claude Code、Codex 等自有订阅的 CLI 智能体。它把任务分发、代码评审与 Git 流程串成闭环，让多智能体协作真正可用。",
+      "features": [
+        "协调智能体自动拆分任务并并行执行",
+        "桌面、移动端与 SSH 远程多端接管",
+        "Diff 批注评审并回传反馈给智能体"
+      ],
+      "audience": "AI 编程开发者、全栈工程师、DevOps 工程师、技术团队负责人、开源贡献者"
+    }
+  ]
+}

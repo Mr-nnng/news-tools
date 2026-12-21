@@ -1,0 +1,34 @@
+{
+  "source": "wallstreet_daily",
+  "date": "2026-12-22",
+  "count": 1,
+  "sections": {
+    "breakfast": {
+      "title": "华尔街见闻早餐 | 2026年12月22日",
+      "uri": "https://wallstreetcn.com/livenews/3218732",
+      "fetched_at": "2026-12-22T07:53:57.496158+08:00",
+      "points": [
+        "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫。",
+        "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face。",
+        "黄仁勋发表内部年终信：为个人失误痛悔致歉，自己将“全力以赴”。“大空头”Burry卖出英伟达看涨期权。",
+        "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造。纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧。",
+        "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代。GPT-6.3 Astra爆火，OpenAI一周新增吞吐量追平ChatGPT 7月整体水平。",
+        "韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。",
+        "港交所：2028年下半年实施股票现货市场T+1结算，延长衍生品盘后交易时段，人民币黄金期货明年登场。",
+        "DeepSeek拿下全球AI生产力评测开放权重模型第一，干活成本仅为Kimi的1/15。",
+        "不到八个月增加167%！马斯克自建芯片工厂投资预估飙升。"
+      ],
+      "article": {
+        "id": 3788624,
+        "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
+        "uri": "https://wallstreetcn.com/articles/3788624",
+        "image": {
+          "uri": "https://wpimg-wscn.awtmt.com/2287ab67-0766-42f4-acc9-600b195b01d1.jpeg",
+          "height": 449,
+          "width": 1024,
+          "size": 90059
+        }
+      }
+    }
+  }
+}

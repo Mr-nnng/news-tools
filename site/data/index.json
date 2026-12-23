@@ -1255,11 +1255,16 @@
     ]
   },
   "wallstreet": {
-    "count": 103,
+    "count": 104,
     "months": [
       {
         "label": "2026年12月",
         "items": [
+          {
+            "date": "2026-12-24",
+            "count": 1,
+            "summary": "见闻早餐 11 条"
+          },
           {
             "date": "2026-12-23",
             "count": 3,

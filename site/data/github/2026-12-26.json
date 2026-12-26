@@ -1,0 +1,280 @@
+{
+  "weekLabel": "2026年第52周",
+  "weekInfo": "2026 年第 52 周 / 2026-12-26",
+  "date": "2026-12-26",
+  "count": 15,
+  "totalCount": 15,
+  "coverSummary": "本周 GitHub Trending 收录 15 个热门仓库，涵盖 AI 智能体 · 开发工具 · 自托管应用 · 安全扫描 · 量化交易 等领域。Argus 本周新增 11506 Star 领跑，immich 以 124189 Star 位居榜首。",
+  "repos": [
+    {
+      "rank": 1,
+      "name": "GNM",
+      "author": "google",
+      "url": "https://github.com/google/GNM",
+      "stars": 9993,
+      "forks": 913,
+      "weeklyStars": 7767,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "谷歌开源的生成式人体测量模型生态，首个发布为高保真三维参数化人头模型 GNM Head，并提供单目图像与视频的拟合推理套件。为计算机视觉、图形学与生成式 AI 提供统一、可商用的统计人体几何表示方案。",
+      "features": [
+        "高保真参数化头模含皮肤眼球牙齿舌头",
+        "单目图像与视频重建三维头部网格",
+        "支持 NumPy、JAX、PyTorch、TensorFlow 后端"
+      ],
+      "audience": "计算机视觉研究员、3D 图形工程师、生成式 AI 开发者、AR/VR 应用开发者、数字人制作团队"
+    },
+    {
+      "rank": 2,
+      "name": "cinetic",
+      "author": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 13337,
+      "forks": 827,
+      "weeklyStars": 9306,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "面向编码智能体的动态设计技能包，只需给出宣传片、产品演示或解释视频的需求简报，智能体即可撰写脚本、编排动画、配乐剪辑并校验导出，同时交付成片与可编辑源码。",
+      "features": [
+        "一句简报生成脚本、动画、配乐与成片",
+        "成片附带可修改源码，支持逐帧调整",
+        "内置特效预览、节奏检测与导出校验工具"
+      ],
+      "audience": "产品市场团队、独立开发者、视频设计师、开源项目维护者、AI 智能体重度用户"
+    },
+    {
+      "rank": 3,
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 12119,
+      "forks": 1115,
+      "weeklyStars": 4978,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "把任意网站逆向为带类型定义的 API 客户端：浏览器或 AI Agent 抓取真实网络流量，模型自动生成可直接运行的调用代码。免去手动翻 DevTools、复制 cURL 再拼客户端的繁琐流程。",
+      "features": [
+        "抓包自动生成多语言类型化客户端代码",
+        "手动或 AI Agent 自主驱动浏览器采集流量",
+        "可接入 Claude Code、Codex、Cursor 等编程助手"
+      ],
+      "audience": "爬虫工程师、逆向工程师、AI Agent 开发者、数据采集分析师、后端集成开发者"
+    },
+    {
+      "rank": 4,
+      "name": "3FS",
+      "author": "deepseek-ai",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": 12843,
+      "forks": 1345,
+      "weeklyStars": 2137,
+      "language": "C++",
+      "langColor": "#F34B7D",
+      "zhDesc": "DeepSeek 开源的高性能分布式文件系统，基于 SSD 与 RDMA 网络为 AI 训练与推理提供共享存储层。采用分离式架构与 CRAQ 强一致性，支撑数据准备、随机采样、并行检查点与 KVCache 推理缓存。",
+      "features": [
+        "分离式架构聚合数千 SSD 带宽，实测读吞吐 6.6 TiB/s",
+        "CRAQ 强一致性与无状态元数据服务，兼容标准文件接口",
+        "原生支撑数据准备、随机采样、并行检查点与 KVCache"
+      ],
+      "audience": "AI 基础设施工程师、分布式存储开发者、大模型训练工程师、集群运维工程师、数据平台架构师"
+    },
+    {
+      "rank": 5,
+      "name": "anarlog",
+      "author": "fastrepl",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 14573,
+      "forks": 1070,
+      "weeklyStars": 4169,
+      "language": "Rust",
+      "langColor": "#DEA584",
+      "zhDesc": "开源本地优先的 AI 会议笔记工具，不派机器人入会，直接采集设备音频并转写为笔记。转录与笔记存于本地 SQLite，原生 Rust/GPUI 重写，是 Granola 的可审计替代方案。",
+      "features": [
+        "免机器人入会，直接采集设备音频转写",
+        "本地 SQLite 存笔记，随时导出 Markdown",
+        "本地模型或自带 API Key，云端可选"
+      ],
+      "audience": "注重隐私的产品经理、远程团队负责人、开源软件爱好者、Rust 桌面应用开发者、会议记录与销售岗位"
+    },
+    {
+      "rank": 6,
+      "name": "garak",
+      "author": "NVIDIA",
+      "url": "https://github.com/NVIDIA/garak",
+      "stars": 13297,
+      "forks": 1947,
+      "weeklyStars": 2675,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "garak 是 NVIDIA 开源的 LLM 漏洞扫描器，内置 190+ 探针检测越狱、提示注入、幻觉、数据泄露等风险。支持本地模型、商业 API 与 Agent 应用，自动化红队测试帮助团队在部署前量化安全隐患。",
+      "features": [
+        "190+ 探针覆盖越狱、注入、幻觉等风险",
+        "生成器/探针/检测器插件化，易扩展自定义",
+        "兼容 Hugging Face、OpenAI、NIM 等主流模型"
+      ],
+      "audience": "AI 安全工程师、LLM 应用开发者、红队测试人员、算法研究员、平台运维工程师"
+    },
+    {
+      "rank": 7,
+      "name": "Vibe-Trading",
+      "author": "HKUDS",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 43821,
+      "forks": 6881,
+      "weeklyStars": 3482,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "港大 HKUDS 开源的个人交易智能体，用一条命令为 AI Agent 赋予行情研究、因子回测、模拟盘与实盘交易能力。让自然语言直接变成可复现的研究报告和可验证的回测结果，并保留完整数据溯源。",
+      "features": [
+        "覆盖25个数据源，自动识别市场并回退取数",
+        "478个因子基准测试与多市场回测引擎",
+        "20家券商连接器，支持模拟盘与受限实盘"
+      ],
+      "audience": "量化研究员、个人投资者、AI Agent 开发者、金融数据分析师、投研团队成员"
+    },
+    {
+      "rank": 8,
+      "name": "agentic-awesome-skills",
+      "author": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 55128,
+      "forks": 7890,
+      "weeklyStars": 3351,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "面向 Claude Code、Codex、Cursor 等 AI 编程代理的可安装技能库，收录近 4000 个 SKILL.md 任务流程。配套 AAS Core 提供本地目录检索与代理自主选型，让重复任务有稳定可复用的执行方式。",
+      "features": [
+        "近 4000 个 SKILL.md 技能可按需单独安装",
+        "覆盖开发、安全、营销、数据等常见场景",
+        "AAS Core 支持本地检索、校验与方案预览"
+      ],
+      "audience": "AI 编程代理用户、独立开发者、前端与全栈工程师、技术团队负责人、AI 应用开发者"
+    },
+    {
+      "rank": 9,
+      "name": "Horizon",
+      "author": "Thysrael",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 18734,
+      "forks": 2637,
+      "weeklyStars": 2685,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Horizon 是开源的 AI 新闻雷达，聚合 RSS、Hacker News、Reddit、X 等十余种信息源。用自定义档案评分筛选去重并生成中英双语每日简报，推送到网页、邮件或微信。",
+      "features": [
+        "聚合 RSS、HN、Reddit、X 等十余种信息源",
+        "自定义档案评分阈值与话题去重精准筛选",
+        "生成中英双语简报并推送网页邮件微信"
+      ],
+      "audience": "技术资讯爱好者、软件开发者、AI 应用开发者、内容创作者、投资研究者"
+    },
+    {
+      "rank": 10,
+      "name": "immich",
+      "author": "immich-app",
+      "url": "https://github.com/immich-app/immich",
+      "stars": 124189,
+      "forks": 8095,
+      "weeklyStars": 2295,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "高性能的自托管照片与视频管理方案，可作为 Google Photos 的开源替代。支持自动备份、人脸识别、AI 语义搜索与多用户共享，让珍贵影像数据完全掌握在自己手中。",
+      "features": [
+        "移动端自动备份照片视频并防止重复",
+        "基于元数据、人脸和 CLIP 的智能搜索",
+        "相册共享、回忆、地图与多用户管理"
+      ],
+      "audience": "自托管爱好者、隐私敏感用户、家庭用户、NAS 玩家、运维工程师"
+    },
+    {
+      "rank": 11,
+      "name": "claude-code-best-practice",
+      "author": "shanraisshan",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars": 76006,
+      "forks": 7343,
+      "weeklyStars": 2788,
+      "language": "HTML",
+      "langColor": "#E34C26",
+      "zhDesc": "Claude Code 实践知识库，系统整理 Subagents、Commands、Skills、Hooks 等核心原语，并收录 84 条来自官方团队与社区的实战技巧。帮助开发者从 Vibe Coding 走向 Agentic Engineering，搭建可复用的 Agent 工作流。",
+      "features": [
+        "详解 Agents、Commands、Skills、Hooks 四大原语最佳实践",
+        "汇总 84 条官方团队与社区实战技巧",
+        "Command→Agent→Skill 编排范例可直接套用"
+      ],
+      "audience": "AI 应用开发者、Claude Code 使用者、Agent 工程师、技术负责人、独立开发者"
+    },
+    {
+      "rank": 12,
+      "name": "Argus",
+      "author": "Ray-lea",
+      "url": "https://github.com/Ray-lea/Argus",
+      "stars": 38023,
+      "forks": 1240,
+      "weeklyStars": 11506,
+      "language": "Rust",
+      "langColor": "#DEA584",
+      "zhDesc": "基于 Rust 与 GPUI Kit 构建的现代 Windows 任务管理器，直接调用系统原生接口，启动与页面切换远快于系统自带工具。内置 30 天资源历史回溯、CPU 温度与磁盘健康等深度排查能力。",
+      "features": [
+        "进程树视图配合文件占用与端口连接排查",
+        "30 天资源占用历史可回看任一时刻最忙进程",
+        "CPU 温度功耗、磁盘 SMART 与显卡遥测"
+      ],
+      "audience": "系统管理员、性能调优工程师、Windows 开发者、技术爱好者、游戏玩家"
+    },
+    {
+      "rank": 13,
+      "name": "Deep-Live-Cam",
+      "author": "hacksider",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "stars": 102341,
+      "forks": 14874,
+      "weeklyStars": 2749,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "开源实时换脸工具，仅需一张人脸图片即可完成摄像头直播换脸和视频深度伪造。内置多人脸映射、嘴部遮罩与跨平台硬件加速，三键即可跑通高质量实时效果。",
+      "features": [
+        "单张图片实时换脸，三步开启直播",
+        "支持 NVIDIA/AMD/Intel/Apple 硬件加速",
+        "嘴部遮罩、多人脸映射与额头调节"
+      ],
+      "audience": "内容创作者、直播主播、影视特效爱好者、AI 视觉研究者、视频后期从业者"
+    },
+    {
+      "rank": 14,
+      "name": "mlflow",
+      "author": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 30462,
+      "forks": 6857,
+      "weeklyStars": 934,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "MLflow 是面向 Agent、LLM 与机器学习模型的开源 AI 工程平台，月下载超 6000 万次。提供追踪、评测、提示词管理与 AI 网关，帮助团队以更低成本把 AI 应用可靠推向生产。",
+      "features": [
+        "一键接入全链路追踪，覆盖 60+ 框架与主流模型",
+        "内置 50+ 评测指标与 LLM 评委，提前拦截效果回退",
+        "AI 网关统一路由限流，兼容 OpenAI 接口管控成本"
+      ],
+      "audience": "AI 应用开发者、算法工程师、MLOps 工程师、平台架构师、数据科学家"
+    },
+    {
+      "rank": 15,
+      "name": "transitions.dev",
+      "author": "Jakubantalik",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "stars": 8113,
+      "forks": 376,
+      "weeklyStars": 1047,
+      "language": "HTML",
+      "langColor": "#E34C26",
+      "zhDesc": "一个可交互的 CSS 过渡动画库，收录 66+ 个精雕细琢的动效，每张卡片都提供可直接复制的自包含 CSS 片段。同时打包为 AI 代理技能，让 Cursor、Claude Code 等工具在你的项目中直接套用这些动效。",
+      "features": [
+        "66+ 现成过渡动画，一键复制可移植 CSS",
+        "CLI 命令行直接拉取动效到项目",
+        "可安装为 AI 代理技能自动应用"
+      ],
+      "audience": "前端开发者、UI/UX 设计师、动效设计师、使用 AI 编程工具的开发者、产品经理"
+    }
+  ]
+}

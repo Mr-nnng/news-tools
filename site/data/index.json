@@ -1,10 +1,15 @@
 {
   "gh": {
-    "count": 29,
+    "count": 30,
     "months": [
       {
         "label": "2026年12月",
         "items": [
+          {
+            "date": "2026-12-26",
+            "count": 15,
+            "summary": "本周 GitHub Trending 收录 15 个热门仓库，涵盖 AI 智能体 · 开发工具 · 自托管应用 · 安全扫描 · 量化交易 等领域。Argus 本周新增 11506 Star 领跑，immich 以 124189 Star 位居榜首。"
+          },
           {
             "date": "2026-12-19",
             "count": 16,

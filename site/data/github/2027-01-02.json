@@ -1,0 +1,262 @@
+{
+  "weekLabel": "2026年第53周",
+  "weekInfo": "2026 年第 53 周 / 2027-01-02",
+  "date": "2027-01-02",
+  "count": 14,
+  "totalCount": 14,
+  "coverSummary": "本周 GitHub Trending 收录 14 个热门仓库，涵盖 AI 智能体 · 文档解析 · 语音合成 · UI/UX 设计等领域。Decepticon 本周新增 9949 Star 领跑，ui-ux-pro-max-skill 以 178113 Star 位居总量榜首。",
+  "repos": [
+    {
+      "rank": 1,
+      "name": "agent-sprite-forge",
+      "author": "0x0funky",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 16830,
+      "forks": 1360,
+      "weeklyStars": 9273,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "一套让 AI 代理直接产出 2D 游戏美术的技能集，涵盖像素角色、精灵表、动画、地图与特效，还可生成浏览器中可玩的完整小游戏。支持 Claude Code、Codex、Grok 与 Antigravity，并能导出到 Godot、Unity 和 Tiled。",
+      "features": [
+        "一句话生成角色、动画、地图与特效素材",
+        "自动校验像素网格配色与脚部滑步",
+        "一键导出 Godot、Unity、Tiled 与网页"
+      ],
+      "audience": "独立游戏开发者、像素美术师、AI 工作流爱好者、Godot 与 Unity 用户、游戏原型设计师"
+    },
+    {
+      "rank": 2,
+      "name": "Horizon",
+      "author": "Thysrael",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 25344,
+      "forks": 3244,
+      "weeklyStars": 7767,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "AI 驱动的个人新闻雷达，聚合 RSS、Hacker News、Reddit、X、GitHub 等十余种信源，按自定义 Profile 评分去重后生成中英双语每日简报。让有限注意力只留给真正值得读的内容。",
+      "features": [
+        "聚合 RSS、HN、Reddit、X 等十余种信源",
+        "自定义 Profile 评分规则与阈值精准过滤",
+        "一键推送邮件、微信、飞书与 GitHub Pages"
+      ],
+      "audience": "开发者、技术管理者、内容创作者、投资人、信息研究者"
+    },
+    {
+      "rank": 3,
+      "name": "MinerU",
+      "author": "opendatalab",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars": 91086,
+      "forks": 7313,
+      "weeklyStars": 5320,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "OpenDataLab 开源的高精度文档解析工具，可将 PDF、Office、WPS、LaTeX、EPUB 等复杂文档转成 LLM 可直接使用的 Markdown 或结构化 JSON。内置 OCR、表格公式图表识别与逐页引用能力，让 Agent 高效读取长文档并溯源。",
+      "features": [
+        "支持 PDF/Office/扫描件等数十种格式解析",
+        "精准还原表格公式图片并输出结构化 JSON",
+        "多档解析精度可选，本地 GPU 加速推理"
+      ],
+      "audience": "大模型应用开发者、RAG 工程师、数据科学家、科研人员、文档数字化从业者"
+    },
+    {
+      "rank": 4,
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 18579,
+      "forks": 1704,
+      "weeklyStars": 7012,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "rae 能把没有公开 API 的网站逆向成带类型定义的 API 客户端：读取页面背后的真实请求，自动生成客户端代码并验证其可用性。本地运行，兼容 Claude Code、Codex、Cursor 等主流智能体。",
+      "features": [
+        "捕获网页真实请求并生成类型化客户端",
+        "自动运行校验生成的代码是否可用",
+        "支持 Claude Code、Codex、Cursor 等"
+      ],
+      "audience": "爬虫工程师、数据工程师、AI 应用开发者、后端开发者、安全逆向研究者"
+    },
+    {
+      "rank": 5,
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 34483,
+      "forks": 6102,
+      "weeklyStars": 9949,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "Decepticon 是 Bitter Security 开源的自主红队智能体，可在隔离 Kali 沙箱中执行从侦察、利用、提权到横向移动与 C2 的真实攻击链。它在 XBOW 基准中解出 104 道题中的 102 道（98.08%），把 AI 渗透测试从脚本演示推向实战流程。",
+      "features": [
+        "完整杀伤链编排，侦察到 C2 全流程自动化",
+        "隔离 Kali 沙箱与持久交互式 shell 会话",
+        "支持 Claude Code、Codex 及 pip SDK 集成"
+      ],
+      "audience": "渗透测试工程师、红队安全研究员、企业安全团队成员、AI 安全开发者、漏洞研究人员"
+    },
+    {
+      "rank": 6,
+      "name": "Agent-Reach",
+      "author": "Panniantong",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 132329,
+      "forks": 11882,
+      "weeklyStars": 8655,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "开源命令行工具，为 AI Agent 打通小红书、B站、YouTube、Reddit、GitHub 等 14 个平台的搜索与内容读取。零 API 费用、只读安全，让 Agent 真正读懂评论区、字幕与结构化数据。",
+      "features": [
+        "一句话装进 Claude Code、Cursor 等 Agent",
+        "抓取小红书评论、B站字幕等需登录内容",
+        "只读运行，登录态仅存本机不上传"
+      ],
+      "audience": "AI Agent 用户、独立开发者、内容研究者、市场调研人员、数据分析师"
+    },
+    {
+      "rank": 7,
+      "name": "ai-pose-gallery-zh",
+      "author": "anhao",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "stars": 14054,
+      "forks": 3509,
+      "weeklyStars": 2851,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "开源 AI 角色参考与合成工作台，四合一图库收录 7,162 条角色卡、姿势、服装与人像数据及 14,022 张本地高清图。内置双模式生图台、ComfyUI 原生节点与零安装 Remote MCP，可直连五大 AI 图像接口一键出图。",
+      "features": [
+        "四合一图库 7,162 条，姿势支持白模/深度图切换",
+        "双模式合成台直连五家 AI 图像接口一键出图",
+        "ComfyUI 原生节点插件 + 零安装 Remote MCP"
+      ],
+      "audience": "AI 绘画创作者、ComfyUI 用户、插画师、AI Agent 开发者、前端工程师"
+    },
+    {
+      "rank": 8,
+      "name": "ui-ux-pro-max-skill",
+      "author": "nextlevelbuilder",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 178113,
+      "forks": 18385,
+      "weeklyStars": 6816,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "面向 AI 编程助手的设计智能技能，基于 194 条行业推理规则，自动生成完整可落地的 UI/UX 设计系统。涵盖风格、配色、字体与反模式清单，让 AI 生成的界面具备专业设计水准。",
+      "features": [
+        "194 条行业规则秒级生成完整设计系统",
+        "内置 80 种 UI 风格与 194 套行业配色",
+        "覆盖 22 种技术栈并可导出设计令牌"
+      ],
+      "audience": "前端开发者、UI/UX 设计师、AI 编程工具用户、独立开发者、产品经理"
+    },
+    {
+      "rank": 9,
+      "name": "raea",
+      "author": "shinyobjectz",
+      "url": "https://github.com/shinyobjectz/raea",
+      "stars": 10401,
+      "forks": 737,
+      "weeklyStars": 3557,
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "zhDesc": "基于 TypeScript 的自有 GPU 渲染引擎，结合 Solid 与 Three.js，让 AI 智能体直接产出视频、动态图形、3D 与游戏。用代码定义画面并按版本复用渲染，把重复的营销视频制作从数分钟压缩到几秒。",
+      "features": [
+        "用代码定义场景，AI 智能体自动剪辑与改写",
+        "一次修改同步生成全部版本与尺寸",
+        "支持光线追踪、音频配乐与局部分块缓存"
+      ],
+      "audience": "AI 智能体开发者、视频与广告制作团队、动效设计师、前端与创意开发者、独立游戏作者"
+    },
+    {
+      "rank": 10,
+      "name": "linkedin-skills",
+      "author": "sergebulaev",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 10003,
+      "forks": 1249,
+      "weeklyStars": 3072,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "为 LinkedIn 打造的 Claude Code 与 Codex 技能包，含 12 个技能，可撰写帖子、评论与回复，检测并去除 AI 腔调。所有内容先生成草稿并等待你确认，不写代码即可搭建稳定的发布节奏。",
+      "features": [
+        "12 个技能覆盖写作、审计与内容规划",
+        "内置人工润色器，按规则去除 AI 痕迹",
+        "接入 Apify 和 Publora，可读取数据并发布"
+      ],
+      "audience": "内容创作者、B2B 创始人、社媒运营、增长营销人员、独立开发者"
+    },
+    {
+      "rank": 11,
+      "name": "VoxCPM",
+      "author": "OpenBMB",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "stars": 47316,
+      "forks": 5339,
+      "weeklyStars": 2621,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "OpenBMB 开源的无分词器语音合成系统，基于扩散自回归架构直接生成连续语音表征，绕过离散分词实现高自然度表达。支持 30 种语言、音色设计与可控声音克隆，输出 48kHz 录音棚级音频，Apache-2.0 可商用。",
+      "features": [
+        "30 种语言免语言标签直接合成，含中文方言",
+        "自然语言描述即可凭空设计全新音色",
+        "参考音频克隆音色，输出 48kHz 高清音频"
+      ],
+      "audience": "语音合成研究者、AI 应用开发者、有声内容创作者、播客与视频博主、智能客服系统工程师"
+    },
+    {
+      "rank": 12,
+      "name": "deer-flow",
+      "author": "bytedance",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 88673,
+      "forks": 12713,
+      "weeklyStars": 1784,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "字节跳动开源的长程超级智能体运行框架，通过沙箱、记忆、工具、技能与子智能体编排，完成研究、编码与创作等数分钟到数小时的任务。它是开箱即用且高度可扩展的 Agent 底座，让复杂多步工作真正落地。",
+      "features": [
+        "内置文件系统、长期记忆与沙箱隔离执行环境",
+        "支持任务规划与子智能体拆分调度复杂流程",
+        "可扩展技能体系并接入多渠道消息网关"
+      ],
+      "audience": "AI 应用开发者、智能体研究者、后端工程师、自动化工作流搭建者、技术团队负责人"
+    },
+    {
+      "rank": 13,
+      "name": "echo-dot-assist",
+      "author": "Gamer92000",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "stars": 4971,
+      "forks": 442,
+      "weeklyStars": 1356,
+      "language": "C",
+      "langColor": "#555555",
+      "zhDesc": "把旧款亚马逊 Echo 音箱改造为本地 Home Assistant 语音卫星的开源方案。保留原厂麦克风阵列与唤醒词引擎，用轻量守护进程替代 Alexa 客户端，全程不联网。",
+      "features": [
+        "保留原厂麦克风与唤醒词，远场识别稳定",
+        "ESPHome 模式接入，支持多房间音乐与蓝牙",
+        "防火墙隔绝亚马逊云，更新签名验证可回滚"
+      ],
+      "audience": "智能家居玩家、Home Assistant 用户、旧设备改造爱好者、嵌入式开发者、隐私敏感用户"
+    },
+    {
+      "rank": 14,
+      "name": "warp",
+      "author": "NVIDIA",
+      "url": "https://github.com/NVIDIA/warp",
+      "stars": 9109,
+      "forks": 903,
+      "weeklyStars": 1550,
+      "language": "Python",
+      "langColor": "#3572A5",
+      "zhDesc": "NVIDIA 开源的 Python 框架，可将普通 Python 函数即时编译为在 CPU 或 GPU 上运行的核函数。它内置物理仿真、机器人、几何处理原语，支持自动微分并与 PyTorch、JAX 等深度学习框架互通。",
+      "features": [
+        "Python 函数 JIT 编译为 CPU/GPU 核函数",
+        "内置物理仿真与机器人几何原语库",
+        "核函数可微分，无缝对接 PyTorch/JAX"
+      ],
+      "audience": "科学计算研究者、机器人工程师、物理仿真开发者、机器学习研究员、图形学工程师"
+    }
+  ]
+}

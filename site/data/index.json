@@ -1,7 +1,17 @@
 {
   "gh": {
-    "count": 30,
+    "count": 31,
     "months": [
+      {
+        "label": "2027年01月",
+        "items": [
+          {
+            "date": "2027-01-02",
+            "count": 14,
+            "summary": "本周 GitHub Trending 收录 14 个热门仓库，涵盖 AI 智能体 · 文档解析 · 语音合成 · UI/UX 设计等领域。Decepticon 本周新增 9949 Star 领跑，ui-ux-pro-max-skill 以 178113 Star 位居总量榜首。"
+          }
+        ]
+      },
       {
         "label": "2026年12月",
         "items": [
